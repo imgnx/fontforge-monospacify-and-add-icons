@@ -1,0 +1,70 @@
+#!/usr/bin/env python
+import sys
+import os
+import fontforge
+
+def pick_target_width(font):
+    best = 0
+    for g in font.glyphs():
+        if not g.isWorthOutputting():
+            continue
+        if g.unicode == -1:
+            continue
+        if g.width > best:
+            best = g.width
+    if best <= 0:
+        best = font.em
+    return best
+
+def main(argv):
+    if len(argv) < 2:
+        print("Usage: fontforge -script make_mono.py /path/to/DonaldSans.otf [out.ttf] [target_width]")
+        return 2
+
+    in_path = argv[1]
+    out_path = argv[2] if len(argv) >= 3 else None
+    target_width_arg = int(argv[3]) if len(argv) >= 4 else None
+
+    font = fontforge.open(in_path)
+
+    target_width = target_width_arg if target_width_arg is not None else pick_target_width(font)
+
+    for g in font.glyphs():
+        if not g.isWorthOutputting():
+            continue
+        if g.unicode == -1:
+            continue
+        g.width = target_width
+
+    base = os.path.splitext(os.path.basename(in_path))[0]
+    mono_name = f"{base} Mono"
+    mono_ps = f"{base.replace(' ', '')}Mono"
+
+    font.familyname = mono_name
+    font.fullname = mono_name
+    font.fontname = mono_ps
+
+    try:
+        font.os2_panose = (2, 11, 6, 9, 2, 2, 4, 2, 2, 4)
+    except Exception:
+        pass
+
+
+    try:
+        font.os2_use_typo_metrics = 1
+    except Exception:
+        pass
+
+    if out_path is None:
+        out_path = os.path.join(os.getcwd(), f"{mono_ps}.ttf")
+
+    font.generate(out_path)
+    font.close()
+
+    print(f"OK: {out_path}")
+    print(f"Target width: {target_width}")
+    return 0
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))
+    
