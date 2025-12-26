@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec /opt/homebrew/bin/codex resume 019b5b90-bc8f-7152-af0d-ef62d7708f2d "$@"

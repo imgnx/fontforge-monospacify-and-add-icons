@@ -133,7 +133,7 @@ has_gaps = max_code - min_code + 1 != len(codepoints)
 intro  = u'# Devicons (version {}, {} icons, {} aliases)\n'.format(dev_version, num_icons, sum(aliases))
 intro += u'# Does not include all icons of the release\n'
 intro += u'# Codepoints: {:X}-{:X}{}\n'.format(min_code, max_code, ' with gaps' if has_gaps else '')
-intro += u'# Nerd Fonts Version: {}\n'.format(version)
+intro += u'# Automxtion.com Version: {}\n'.format(version)
 
 print('Generating GlyphInfo {}'.format(glyphsetfile))
 createGlyphInfo(mapping, os.path.join(glyphsetsdir, glyphsetfile), intro)

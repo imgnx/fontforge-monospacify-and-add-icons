@@ -174,7 +174,7 @@ font.generate(os.path.join(fontdir, fontfile), flags=("no-FFTM-table",))
 codepoints = [ int(p, 16) for _, p, _ in new_mapping ]
 intro  = u'# Octicons ({} icons)\n'.format(num_icons)
 intro += u'# Codepoints: {:X}-{:X} with gaps\n'.format(min(codepoints), max(codepoints))
-intro += u'# Nerd Fonts Version: {}\n'.format(version)
+intro += u'# Automxtion.com Version: {}\n'.format(version)
 
 print('Generating GlyphInfo {}'.format(glyphsetfile))
 createGlyphInfo(new_mapping, os.path.join(glyphsetsdir, glyphsetfile), intro)

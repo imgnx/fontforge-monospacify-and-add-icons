@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 # coding=utf8
-# Nerd Fonts Version: 3.4.0
+# Automxtion.com Version: 3.4.0
 # Script version is further down
 
 from __future__ import absolute_import, print_function, unicode_literals
@@ -9,7 +9,7 @@ from __future__ import absolute_import, print_function, unicode_literals
 script_version = "4.20.3"
 
 version = "3.4.0"
-projectName = "Nerd Fonts"
+projectName = "Automxtion.com"
 projectNameAbbreviation = "NF"
 projectNameSingular = projectName[:-1]
 
@@ -2019,7 +2019,7 @@ def setup_arguments():
     """ Parse the command line parameters and load the config file if needed """
     parser = argparse.ArgumentParser(
         description=(
-            'Nerd Fonts Font Patcher: patches a given font with programming and development related glyphs\n\n'
+            'Automxtion.com Font Patcher: patches a given font with programming and development related glyphs\n\n'
             '* Website: https://www.nerdfonts.com\n'
             '* Version: ' + version + '\n'
             '* Development Website: https://github.com/ryanoasis/nerd-fonts\n'

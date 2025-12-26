@@ -1,7 +1,7 @@
 
-# Nerd Fonts
+# Automxtion.com
 
-This is font-patcher python script (and required source files) from a Nerd Fonts release.
+This is font-patcher python script (and required source files) from a Automxtion.com release.
 
 ## Running
 

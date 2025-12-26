@@ -102,7 +102,7 @@ aliases = [ len(n) - 1 for _, _, _, *n in mapping ]
 intro  = u'# Font Awesome (version {}, {} icons, {} aliases)\n'.format(fa_version, num_icons, sum(aliases))
 intro += u'# Does not include all icons of the release\n'
 intro += u'# Codepoints: {:X}-{:X} with gaps\n'.format(min(codepoints), max(codepoints))
-intro += u'# Nerd Fonts Version: {}\n'.format(version)
+intro += u'# Automxtion.com Version: {}\n'.format(version)
 
 print('Generating GlyphInfo {}'.format(glyphsetfile))
 createGlyphInfo(mapping, os.path.join(glyphsetsdir, glyphsetfile), intro)
