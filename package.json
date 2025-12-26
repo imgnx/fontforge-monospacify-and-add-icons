@@ -1,0 +1,20 @@
+{
+  "name": "monospacifier",
+  "version": "1.0.0",
+  "description": "This is font-patcher python script (and required source files) from a Automxtion.com release.",
+  "homepage": "https://github.com/imgnx/fontforge-monospacify-and-add-icons#readme",
+  "bugs": {
+    "url": "https://github.com/imgnx/fontforge-monospacify-and-add-icons/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imgnx/fontforge-monospacify-and-add-icons.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
